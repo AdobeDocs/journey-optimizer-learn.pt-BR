@@ -43,4 +43,4 @@ ht-degree: 0%
 
 Crie um modelo de otimização de IA personalizado e uma fórmula de classificação baseada em regras e, em seguida, monte sua coleção de ofertas, regras de elegibilidade e método de classificação em uma estratégia de seleção reutilizável.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508721/?captions=por_br&learn=on&enablevpops)

@@ -1,12 +1,11 @@
 ---
 title: Exercício 3 - Criar um método de classificação e uma estratégia de seleção
-description: Crie um modelo de otimização de IA personalizado e uma fórmula de classificação baseada em regras e, em seguida, monte sua coleção de ofertas, regras de elegibilidade e método de classificação em uma estratégia de seleção reutilizável.
-feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: 2026-11-20
+description: Crie um modelo de otimização de IA e uma fórmula de classificação e, em seguida, combine ofertas, regras de elegibilidade e classificação em uma estratégia de seleção reutilizável.
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 459
+last-substantial-update: 2026-12-04
 jira: KT-23210
 index: false
 recommendations: noCatalog, noDisplay
@@ -34,9 +33,9 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 02a0931f8d9ae06241d6f78cee47c61ba70bd2bb
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '72'
+source-wordcount: '65'
 ht-degree: 0%
 ---
 
@@ -44,4 +43,4 @@ ht-degree: 0%
 
 Crie um modelo de otimização de IA personalizado e uma fórmula de classificação baseada em regras e, em seguida, monte sua coleção de ofertas, regras de elegibilidade e método de classificação em uma estratégia de seleção reutilizável.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508721/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)

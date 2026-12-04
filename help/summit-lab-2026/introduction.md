@@ -1,11 +1,11 @@
 ---
-title: Decisão alimentada por IA para experiências da Web no Adobe Journey Optimizer - Introdução
-description: Saiba como criar um sistema de decisão usando o Adobe Journey Optimizer. Configure uma lógica que identifique a oferta de produto mais adequada por cliente, considerando o perfil financeiro e as ações em tempo real, e implante de forma consistente por meio de banner da Web e SMS.
+title: Adobe Journey Optimizer Web Decisioning - Introdução
+description: Saiba como criar um fluxo de trabalho de decisão no Adobe Journey Optimizer para selecionar ofertas de produtos personalizados e entregá-las por meio de banners da Web e SMS.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -34,9 +34,9 @@ level_v2:
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '161'
 ht-degree: 0%
 ---
 
@@ -46,6 +46,10 @@ Originalmente apresentado na Adobe Summit 2026 como Lab L610, este tutorial o or
 
 Durante os cinco exercícios, você aprenderá a construir um sistema de decisão para o SecurFinancial usando o Adobe Journey Optimizer. Você configura a lógica que identifica a oferta de produto mais adequada por cliente com base em seu perfil financeiro e ações em tempo real e a implanta consistentemente por meio de um banner da Web e SMS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3489063/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3489058/?learn=on&enablevpops)
 
-Exiba a pasta de trabalho [aqui](https://adobelabs.dev/developers/l610/).
+Veja a pasta de trabalho do laboratório do Summit [aqui](https://adobelabs.dev/events/summit26/developers/l610/).
+
+>[!NOTE]
+>
+>O ambiente de laboratório usado neste tutorial estava disponível somente durante a sessão ao vivo do Summit. Use a pasta de trabalho do Summit Lab como referência para entender o fluxo de trabalho. Talvez não seja possível reproduzir cada etapa em seu próprio ambiente.

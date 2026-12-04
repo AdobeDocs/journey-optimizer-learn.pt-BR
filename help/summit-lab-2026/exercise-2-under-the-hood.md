@@ -1,11 +1,11 @@
 ---
 title: Sob os panos - regras de ofertas, coleções e decisões
-description: Saiba como ofertas, coleções e regras de qualificação são configuradas no Adobe Journey Optimizer Decisioning para controlar quais clientes se qualificam para qual oferta de produto.
+description: Explore como as ofertas, coleções e regras de qualificação no Adobe Journey Optimizer Decisioning determinam quais clientes se qualificam para ofertas de produtos.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 567
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 568
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21209
 index: false
@@ -33,9 +33,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '64'
+source-wordcount: '60'
 ht-degree: 0%
 ---
 
@@ -43,4 +43,4 @@ ht-degree: 0%
 
 Saiba como ofertas, coleções e regras de qualificação são configuradas no Adobe Journey Optimizer Decisioning para controlar quais clientes se qualificam para qual oferta de produto.
 
->[!VIDEO](https://video.tv.adobe.com/v/3491095/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3491078/?learn=on&enablevpops)

@@ -28,7 +28,7 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: dc29219ecc60b914f89ab5f7f8a67b67dfcd491a
 workflow-type: tm+mt
 source-wordcount: '3810'
 ht-degree: 35%
@@ -358,7 +358,7 @@ CARDS
 
 ### SMS/MMS/RCS
 
-Configure **canais SMS/MMS/RCS** com os provedores padrão (Twilio, Synch ou Infobip) ou usando um provedor SMS personalizado:
+Configure **canais SMS/MMS/RCS** com os provedores padrão (Twilio, Sinch ou Infobip) ou usando um provedor SMS personalizado:
 
 <!--
 CARDS

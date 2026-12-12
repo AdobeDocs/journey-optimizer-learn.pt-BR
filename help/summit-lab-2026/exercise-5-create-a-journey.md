@@ -36,4 +36,4 @@ ht-degree: 0%
 
 Neste exercício, você reutiliza a estratégia de seleção em uma jornada acionada por comportamento para delivery de oferta de SMS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509238/?captions=por_br&learn=on&enablevpops)

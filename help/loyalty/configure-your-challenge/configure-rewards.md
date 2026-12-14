@@ -1,6 +1,6 @@
 ---
 title: Configurar recompensas
-description: Saiba como configurar as recompensas por desafio selecionando tipos de recompensa, definindo métodos de entrega e recompensando os participantes em marcos importantes ou na conclusão do desafio.
+description: Saiba como configurar recompensas de desafio selecionando tipos de recompensa, definindo métodos de entrega e recompensando participantes em marcos importantes ou na conclusão do desafio.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 50
-ht-degree: 8%
-
+workflow-type: ht
+source-wordcount: '50'
+ht-degree: 100%
 ---
-
 
 # Configurar recompensas
 
-Saiba como configurar as recompensas por desafio selecionando tipos de recompensa, definindo métodos de entrega e recompensando os participantes em marcos importantes ou na conclusão do desafio.
+Saiba como configurar recompensas de desafio selecionando tipos de recompensa, definindo métodos de entrega e recompensando participantes em marcos importantes ou na conclusão do desafio.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496485/?captions=por_br&learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: Configurar um desafio de fidelidade
-description: Saiba como configurar um desafio de fidelidade selecionando o tipo correto de desafio, configurando públicos e programações, definindo regras de participação e controlando como o progresso é monitorado e recompensado.
+title: Configure um desafio de fidelidade
+description: Saiba como configurar um desafio de fidelidade selecionando o tipo correto de desafio, configurando públicos-alvo e cronogramas, definindo regras de participação e controlando como o progresso é monitorado e recompensado.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# Configure um desafio de fidelidade
 
-# Configurar um desafio de fidelidade
-
-Saiba como configurar um desafio de fidelidade selecionando o tipo correto de desafio, configurando públicos e programações, definindo regras de participação e controlando como o progresso é monitorado e recompensado.
+Saiba como configurar um desafio de fidelidade selecionando o tipo correto de desafio, configurando públicos-alvo e cronogramas, definindo regras de participação e controlando como o progresso é monitorado e recompensado.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496475/?captions=por_br&learn=on&enablevpops)

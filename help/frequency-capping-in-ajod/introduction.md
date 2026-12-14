@@ -1,6 +1,6 @@
 ---
-title: Implementar o limite de frequência em ofertas do Adobe Journey Optimizer (AJO) fornecidas pelo AJO Decisioning
-description: Este tutorial estende uma implementação existente do Adobe Journey Optimizer (AJO) habilitando o limite de frequência em ofertas fornecidas com o AJO Decisioning. Ele descreve como capturar eventos de impressão e interação usados no limite de frequência.
+title: Implementar limite de frequência em ofertas do Adobe Journey Optimizer (AJO) entregues por meio da tomada de decisão do AJO
+description: Este tutorial estende uma implementação existente do Adobe Journey Optimizer (AJO) ao habilitar o limite de frequência em ofertas veiculadas usando a tomada de decisão do AJO. Ele descreve como capturar eventos de impressão e interação usados no limite de frequência.
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,23 +24,23 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '214'
-ht-degree: 7%
+ht-degree: 100%
 ---
-# Implementar o limite de frequência em ofertas do Adobe Journey Optimizer (AJO) fornecidas pelo AJO Decisioning
+# Implementar limite de frequência em ofertas do Adobe Journey Optimizer (AJO) entregues por meio da tomada de decisão do AJO
 
 Este tutorial demonstra como aplicar o limite de frequência a ofertas no Adobe Journey Optimizer para controlar a frequência com que os usuários veem a mesma oferta ao longo do tempo.
 
-Este tutorial presume que você já configurou uma campanha do AJO seguindo o [tutorial sobre como personalizar ofertas com base nas condições meteorológicas](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)
+Este tutorial pressupõe que uma campanha do AJO já tenha sido configurada seguindo o [tutorial sobre personalização de ofertas com base nas condições meteorológicas](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)
 
-Ao capturar eventos decisioning.propositionDisplay e decisioning.propositionInteract por meio do Adobe Web SDK e mapeá-los para esquemas XDM no Adobe Experience Platform (AEP), o Adobe Journey Optimizer pode rastrear com precisão as impressões e interações da oferta, permitindo o limite de frequência para limitar a frequência com que uma oferta é exibida a um usuário.
+Ao capturar eventos decisioning.propositionDisplay e decisioning.propositionInteract por meio do SDK da web da Adobe e realizar o mapeamento deles para esquemas XDM na Adobe Experience Platform (AEP), o Adobe Journey Optimizer pode rastrear com precisão as impressões e interações da oferta, habilitando o limite de frequência para limitar a regularidade com que uma oferta é mostrada a um usuário.
 
 ## Pré-requisitos para este tutorial
 
-Antes de continuar, verifique se você tem uma campanha válida do Adobe Journey Optimizer usando a Decisão que está oferecendo ofertas ativamente em uma superfície da Web.
+Antes de prosseguir, certifique-se de ter uma campanha válida do Adobe Journey Optimizer usando a tomada de decisão que esteja veiculando ofertas ativamente a uma superfície da web.
 
-Este tutorial presume que o delivery de ofertas já está funcionando e se concentra exclusivamente na configuração e validação do comportamento de limite de frequência.
+Este tutorial pressupõe que a entrega de ofertas já está funcionando e se concentra exclusivamente na configuração e validação do comportamento do limite de frequência.
 
 
 

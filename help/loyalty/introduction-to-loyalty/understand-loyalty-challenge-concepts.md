@@ -1,6 +1,6 @@
 ---
 title: Entender os conceitos de desafio de fidelidade
-description: Entenda os conceitos e o vocabulário principais por trás do Journey Optimizer Loyalty. Você aprenderá sobre os componentes de um desafio de fidelidade (desafios, tarefas e recompensas) e como as peças se encaixam, para que você tenha o modelo mental necessário antes de criar uma no próximo módulo.
+description: Entenda os conceitos principais e o vocabulário por trás do Journey Optimizer Loyalty. Aprenda o que compõe um desafio de fidelidade — desafios, tarefas e recompensas — e como as peças se encaixam, para ter o modelo mental necessário antes de criar um no próximo módulo.
 role: Admin, User
 level: Beginner
 doc-type: Slideshow
@@ -20,14 +20,14 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '90'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Entender os conceitos de desafio de fidelidade
 
-Entenda os conceitos e o vocabulário principais por trás do Journey Optimizer Loyalty. Você aprende o que constitui um desafio de fidelidade e como as peças se encaixam, de modo que você tem o modelo mental necessário antes de construir um no próximo módulo.
+Entenda os conceitos principais e o vocabulário por trás do Journey Optimizer Loyalty. Você aprende o que compõe um desafio de fidelidade e como as peças se encaixam para ter o modelo mental necessário antes de criar um no próximo módulo.
 
 >[!SLIDE](understand-loyalty-challenge-concepts)
 

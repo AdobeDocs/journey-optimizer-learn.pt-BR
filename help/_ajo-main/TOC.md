@@ -4,9 +4,9 @@ user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: Esses são os tutoriais do Journey Optimizer.
 auto-video-transcripts: true
 source-git-commit: b2e6c25d304a0f2f36e8661134514db8e069af3a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1651'
-ht-degree: 96%
+ht-degree: 100%
 ---
 
 # Tutoriais do Journey Optimizer {#tutorials}
@@ -15,7 +15,7 @@ ht-degree: 96%
 + Introdução ao Journey Optimizer {#introduction-to-journey-optimizer}
   + [Journey Optimizer – Visão geral](/help/introduction/journey-optimizer-overview.md)
   + [Principais recursos](/help/introduction/key-capabilities.md)
-  + [Funções e a interface do usuário](/help/introduction/roles-and-the-user-interface-feature-video.md)
+  + [Funções e a interface](/help/introduction/roles-and-the-user-interface-feature-video.md)
   + {hide-from-toc}[Arquitetura](/help/introduction/architecture.md)
   + [Recursos de publicações de conteúdo para dispositivos móveis para profissionais de marketing](/help/channels/mobile-capabilities.md)
   + [Recursos móveis para desenvolvedores](/help/channels/mobile-capabilities-for-developers.md)
@@ -188,7 +188,7 @@ ht-degree: 96%
     + Acionar decisões a partir de acionadores externos e interações {#trigger}
       + [Acionar jornada no envio do formulário](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/trigger-journey-on-form-submission/introduction){target="_blank"}
       + [Personalizar ofertas com dados meteorológicos em tempo real](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}
-    + [Decisão baseada em IA para experiências da Web no Adobe Journey Optimizer (tutorial)](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
+    + [Tomada de decisões viabilizada por IA para experiências da web no Adobe Journey Optimizer (tutorial)](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
   + Gestão de decisões {#decision-management}
     + [Introdução à gestão de decisões](/help/decision-management/introduction-to-decision-management.md)
     + [Demonstração dos recursos de gestão de decisões](/help/decision-management/demo-of-decision-management-capabilities.md)
@@ -277,10 +277,10 @@ ht-degree: 96%
     + [Criar e publicar instâncias do manual de estratégia](https://experienceleague.adobe.com/pt-br/docs/platform-learn/tutorials/use-case-playbooks/create-and-publish-a-playbook-instance){target="_blank"}
 + Exercícios, laboratórios e desafios {#exercises-and-challenges}
   + [Configurar uma sandbox de treinamento](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/configure-a-training-sandbox/introduction-and-prerequisites)
-  + {hide-from-toc}[Desafiostarget="_blank"](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites)
+  + {hide-from-toc}[Desafios](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites){target="_blank"}
   + Summit Labs {#summit-labs}
     + [Crie momentos personalizados em dispositivos móveis com o Adobe Journey Optimizer (2024)](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/build-personalized-mobile-moments/lab-overview){target="_blank"}
     + [Dimensionamento da orquestração para engajamento onicanal no Adobe Journey Optimizer (2025)](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/scaling-orchestration-to-omnichannel-engagement/introduction){target="_blank"}
-    + [Decisão baseada em IA para experiências da Web no Adobe Journey Optimizer (2026)](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
+    + [Tomada de decisões viabilizada por IA para experiências da web no Adobe Journey Optimizer (2026)](https://experienceleague.adobe.com/pt-br/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
 + Sessões ao vivo e aprofundamentos {#live-sessions-and-deep-dives}
   + [Gravações do programa Experience League LIVE](/help/_ajo-main/experience-league-live-show-recordings.md)

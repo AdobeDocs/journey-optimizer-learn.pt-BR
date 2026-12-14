@@ -1,6 +1,6 @@
 ---
 title: Analise o desempenho de fidelidade com o painel de insights
-description: Explore o painel Insights de fidelidade, onde os insights gerados por IA mostram alterações significativas e priorizam as descobertas por KPI.
+description: Explore o painel Insights de fidelidade, em que os insights gerados por IA mostram alterações significativas e priorizam as descobertas por KPI.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -17,13 +17,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '48'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Analise o desempenho de fidelidade com o painel de insights
 
-Explore o painel Insights de fidelidade, onde os insights gerados por IA mostram alterações significativas e priorizam as descobertas por KPI.
+Explore o painel Insights de fidelidade, em que os insights gerados por IA mostram alterações significativas e priorizam as descobertas por KPI.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502413/?learn=on&enablevpops)

@@ -1,5 +1,5 @@
 ---
-title: Crie tarefas para seu desafio de fidelidade
+title: Crie tarefas para o desafio de fidelidade
 description: Saiba como criar e configurar tarefas de desafio de fidelidade usando atividades de compra, gasto e evento personalizado, incluindo regras de elegibilidade, exclusões e modelos de tarefa reutilizáveis.
 role: User
 level: Beginner
@@ -25,14 +25,12 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 60
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '60'
+ht-degree: 100%
 ---
 
-
-# Crie tarefas para seu desafio de fidelidade
+# Crie tarefas para o desafio de fidelidade
 
 Saiba como criar e configurar tarefas de desafio de fidelidade usando atividades de compra, gasto e evento personalizado, incluindo regras de elegibilidade, exclusões e modelos de tarefa reutilizáveis.
 

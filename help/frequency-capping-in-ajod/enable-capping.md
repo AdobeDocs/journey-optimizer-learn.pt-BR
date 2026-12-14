@@ -1,6 +1,6 @@
 ---
-title: Ativar o limite de frequência para uma campanha do AJO
-description: O limite de frequência no Adobe Journey Optimizer é aplicado no nível da oferta individual e depende da captura de eventos de impressão e clique na oferta. Isso requer o rastreamento de eventos decisioning.propositionDisplay e decisioning.propositionInteract usando o Adobe Web SDK e mapeando-os para um esquema XDM Experience Event atualizado no Adobe Experience Platform.
+title: Habilitar o limite de frequência para uma campanha do AJO
+description: O limite de frequência no Adobe Journey Optimizer é aplicado no nível de oferta individual e depende da captura de eventos de impressão e de clique da oferta. Isso requer o rastreamento dos eventos decisioning.propositionDisplay e decisioning.propositionInteract usando o SDK da web da Adobe e o mapeamento deles para um esquema atualizado de Evento de experiência XDM na Adobe Experience Platform.
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,35 +24,35 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '230'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# Ativar o limite de frequência para uma campanha do AJO
+# Habilitar o limite de frequência para uma campanha do AJO
 
 Para aplicar o limite de frequência às ofertas, conclua as seguintes etapas:
 
-## Atualizar o esquema de evento
+## Atualize o esquema do evento
 
 * Atualize o esquema de evento existente adicionando o grupo de campos como mostrado
-* ![esquema-evento](assets/schema.png)
+* ![event-schema](assets/schema.png)
 
-## Atualizar o limite de frequência da oferta
+## Atualize o limite de frequência da oferta
 
 
 * ![oferta](assets/offer-capping.png)
 
-## Adicionar token de rastreamento à oferta
+## Adicione o token de rastreamento à oferta
 
 Edite a política de decisão usada na campanha adicionando uma oferta substituta
-![fallback](assets/fallback.png)
+![substituição](assets/fallback.png)
 
-O trackingToken e o ItemID podem ser adicionados clicando no ícone da política de decisão na navegação à esquerda e detalhando a árvore de decisão para selecionar o itemID e o trackingToken.
+O trackingToken e o ItemID podem ser adicionados clicando no ícone da política de decisão na navegação à esquerda e fazendo uma busca detalhada na árvore de decisão para selecionar o itemID e o trackingToken.
 
-Adicione a ID do item e o token de rastreamento à div que contém a oferta, conforme mostrado abaixo
+Adicione o ID do item e o token de rastreamento à div que contém a oferta, conforme mostrado abaixo
 ![id-and-tracking-token](assets/id-and-tracking-token.png)
 
-Isso garante que cada oferta renderizada inclua um token de rastreamento de dados, essencial para garantir uma impressão precisa e um rastreamento de eventos de cliques.
+Isso garante que cada oferta renderizada inclua um data-tracking-token, o que é essencial para o rastreamento preciso de eventos de impressão e clique.
 
 
 Ative a campanha modificada.
@@ -60,4 +60,4 @@ Ative a campanha modificada.
 
 ## Enviar eventos de impressão e rastreamento
 
-Modifique o código JavaScript existente para capturar e enviar eventos de impressão e interação da oferta para a Adobe Experience Platform usando o Adobe Web SDK. Consulte o [código de amostra fornecido aqui.](capture-impression-click-events.md)
+Modifique o código JavaScript existente para capturar e enviar eventos de impressão e interação da oferta para a Adobe Experience Platform usando o SDK da web da Adobe. Consulte o [código de exemplo fornecido aqui.](capture-impression-click-events.md)

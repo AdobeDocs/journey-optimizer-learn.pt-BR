@@ -1,6 +1,6 @@
 ---
 title: Verificar dados de fidelidade e configurar relatórios de desempenho
-description: Saiba como testar a assimilação de dados de eventos e perfis de fidelidade, verificar conjuntos de dados e perfis unificados de clientes e definir as configurações de Desempenho de fidelidade.
+description: Saiba como testar a ingestão de perfis de fidelidade e dados do evento, verificar conjuntos de dados e perfis de cliente unificados e definir as configurações de desempenho de fidelidade.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: c6d18e0a5cc1f80affb52852be6d7fcc6c832fe1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # Verificar dados de fidelidade e configurar relatórios de desempenho
 
-Saiba como enviar dados de perfil de fidelidade de exemplo e de evento para a Adobe Experience Platform, verificar se eles aparecem nos conjuntos de dados e no perfil de cliente unificado, selecionar os conjuntos de dados e priorizar um KPI nas configurações de Desempenho de fidelidade.
+Saiba como enviar dados de exemplo de perfil de fidelidade e de evento para a Adobe Experience Platform, verificar se aparecem nos conjuntos de dados e no perfil de cliente unificado e, em seguida, selecionar os conjuntos de dados e priorizar um KPI nas configurações de Desempenho de fidelidade.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504124/?captions=por_br&learn=on)

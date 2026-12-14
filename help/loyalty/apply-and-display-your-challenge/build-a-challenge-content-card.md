@@ -1,6 +1,6 @@
 ---
-title: Criar um cartão de conteúdo de desafio
-description: Saiba como criar um cartão de conteúdo de desafio usando modelos, imagens, botões e configurações de aplicativo pré-criados para promover desafios de fidelidade e exibir o progresso dos participantes no aplicativo.
+title: Crie um cartão de conteúdo de desafio
+description: Saiba como criar um cartão de conteúdo de desafio usando modelos, imagens, botões e configurações do aplicativo pré-criados para promover desafios de fidelidade e exibir o progresso dos participantes no aplicativo.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -27,15 +27,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 64
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '64'
+ht-degree: 100%
 ---
 
+# Crie um cartão de conteúdo de desafio
 
-# Criar um cartão de conteúdo de desafio
-
-Saiba como criar um cartão de conteúdo de desafio usando modelos, imagens, botões e configurações de aplicativo pré-criados para promover desafios de fidelidade e exibir o progresso dos participantes no aplicativo.
+Saiba como criar um cartão de conteúdo de desafio usando modelos, imagens, botões e configurações do aplicativo pré-criados para promover desafios de fidelidade e exibir o progresso dos participantes no aplicativo.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496533/?captions=por_br&learn=on&enablevpops)

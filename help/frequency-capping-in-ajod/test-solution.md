@@ -1,6 +1,6 @@
 ---
 title: Testar a solução
-description: Crie uma página da Web simples para capturar eventos de impressão e clique nas ofertas.
+description: Crie uma página da web simples para capturar eventos de impressão e clique nas ofertas.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '241'
-ht-degree: 1%
+ht-degree: 100%
 ---
 # Testar a solução
 
-## Implantar os ativos de amostra
+## Implante os ativos de amostra
 
-Se você não tiver o Node.js instalado, baixe e [instale-o daqui](https://nodejs.org/)
+Se não tiver o Node.js instalado, baixe e [instale-o aqui](https://nodejs.org/)
 
 Verifique a instalação executando:
 
@@ -41,53 +41,53 @@ Verifique a instalação executando:
 
 `npm -v`
 
-## Configurar a pasta do projeto
+## Configure a pasta do projeto
 
-Crie um novo diretório para o aplicativo de amostra usando os seguintes comandos:
+Crie um novo diretório para o aplicativo de exemplo usando os seguintes comandos:
 
 `mkdir frequency-capping `
 
 `cd frequency-capping `
 
-## Inicializar o projeto
+## Inicialize o projeto
 
 `npm init -y`
 
-## Instalar as estruturas necessárias
+## Instale as estruturas necessárias
 
 `npm install express`
 
 ## Copiar arquivos de ativos
 
-* Descompacte e coloque o conteúdo do [server.zip](assets/server.zip) na pasta `frequency-capping`.
+* Descompacte e coloque o conteúdo de [server.zip](assets/server.zip) na pasta `frequency-capping`.
 * Extraia o conteúdo de [public.zip](assets/public.zip)para a pasta &#39;frequency-capping&#39;
 
-## Atualizar o url da superfície no arquivo javascript
+## Atualize o URL da superfície no arquivo JavaScript
 
-Abra o `frequency-capping.js` localizado em `public\scripts` e atualize a propriedade de superfícies para corresponder à configuração de canal usada na campanha
+Abra o `frequency-capping.js` localizado em `public\scripts` e atualize a propriedade de superfícies para corresponder à configuração de canais usada na campanha
 
-## Iniciar servidor JS do nó
+## Inicie o servidor node js
 
-Navegue até a pasta `c:\frequency-capping`. Execute o comando `node server.js` para iniciar o servidor js do nó na porta 3000
+Navegue até a pasta `c:\frequency-capping`. Execute o comando `node server.js` para iniciar o servidor node js na porta 3000
 
 
-## Atualizar a propriedade Tags do Adobe Experience Platform
+## Atualizar a propriedade de tags da Adobe Experience Platform
 
-Abra o arquivo `frequency-capping.html` localizado na pasta `public` do editor de texto e substitua a marca de script pela marca de script da Propriedade de Marca da Adobe Experience Platform criada na etapa anterior deste tutorial. Certifique-se de salvar o arquivo
+Abra o arquivo `frequency-capping.html` localizado na pasta `public` em um editor de texto e substitua a tag de script pela tag de script da propriedade de tags da Adobe Experience Platform criada na etapa anterior deste tutorial. Certifique-se de salvar o arquivo
 
 ```
 <script src="https://assets.adobedtm.com/AEM_TAGS/launch-ENabcd1234.min.js" async></script>
 ```
 
-## Interagir com as ofertas
+## Interaja com as ofertas
 
-* Abra a [página da Web](http://localhost:3000) em seu navegador favorito.
-* Interagir com a oferta
+* Abra a [página da web](http://localhost:3000) no seu navegador preferido.
+* Interaja com a oferta
 * Atualizar a página
-* Dependendo das regras de limite de frequência, você deve ver uma nova oferta
+* Dependendo das regras de limite de frequência, uma nova oferta deve ser exibida
 
-## Exibir o relatório
+## Visualize o relatório
 
-* Fazer logon no Journey Optimizer
-* Navegue até Gerenciamento de Jornadas ->Campanhas
-* Clique na campanha e selecione o relatório apropriado no menu de relatório.
+* Faça logon no Journey Optimizer
+* Navegue até Gerenciamento de jornada ->Campanhas
+* Clique na campanha e, em seguida, selecione o relatório apropriado no menu de relatórios.

@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Saiba como configurar mensagens multicanal para cada estágio de um desafio de fidelidade, desde convites e mensagens de engajamento até notificações de conclusão e recompensa.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497459/?captions=por_br&learn=on&enablevpops)

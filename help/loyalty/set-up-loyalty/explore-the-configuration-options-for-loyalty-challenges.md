@@ -32,4 +32,4 @@ ht-degree: 100%
 
 Explore as opções de configuração que oferecem suporte a desafios de fidelidade, incluindo configurações globais, relatórios, recompensas, mapeamento de evento, estoque de produtos e exclusões. Para obter orientações detalhadas sobre a configuração, assista aos vídeos dedicados sobre provedores de recompensas e mapeamento de eventos.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504405/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504418/?captions=por_br&learn=on&enablevpops)

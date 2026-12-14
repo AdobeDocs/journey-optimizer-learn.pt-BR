@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Saiba como configurar recompensas de desafio selecionando tipos de recompensa, definindo métodos de entrega e recompensando participantes em marcos importantes ou na conclusão do desafio.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496485/?captions=por_br&learn=on&enablevpops)

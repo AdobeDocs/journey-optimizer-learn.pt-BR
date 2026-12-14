@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Saiba como enviar dados de exemplo de perfil de fidelidade e de evento para a Adobe Experience Platform, verificar se aparecem nos conjuntos de dados e no perfil de cliente unificado e, em seguida, selecionar os conjuntos de dados e priorizar um KPI nas configurações de Desempenho de fidelidade.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504119/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504124/?captions=por_br&learn=on)

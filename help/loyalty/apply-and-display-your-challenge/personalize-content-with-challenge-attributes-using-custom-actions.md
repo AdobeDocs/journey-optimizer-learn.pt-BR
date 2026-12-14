@@ -41,4 +41,4 @@ ht-degree: 100%
 
 Saiba como recuperar dados de desafio com uma ação personalizada e usá-los para personalizar dinamicamente cartões de conteúdo e experiências baseadas em código de acordo com o progresso e as recompensas do desafio de cada membro.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503388/?captions=por_br&learn=on&enablevpops)

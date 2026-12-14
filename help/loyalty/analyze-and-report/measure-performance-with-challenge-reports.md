@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Use relatórios e painéis de desafios para medir a participação, as taxas de conclusão e a receita do seu programa de fidelidade.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497563/?captions=por_br&learn=on&enablevpops)

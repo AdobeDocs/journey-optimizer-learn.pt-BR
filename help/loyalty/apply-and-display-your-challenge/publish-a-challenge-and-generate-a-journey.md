@@ -37,4 +37,4 @@ ht-degree: 100%
 
 Saiba como publicar um desafio e gerar uma jornada automaticamente. Descubra como as comunicações de desafio são traduzidas na orquestração de jornada, revise a estrutura de jornada gerada e personalize-a com condições adicionais, decisões ou lógica de otimização.
 
->[!VIDEO](https://video.tv.adobe.com/v/3498577/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3498581/?captions=por_br&learn=on&enablevpops)

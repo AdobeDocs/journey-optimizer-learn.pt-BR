@@ -35,4 +35,4 @@ ht-degree: 100%
 
 Saiba como configurar um provedor de recompensas, criar definições de recompensa e configurar conteúdos de recompensa para que o Adobe Journey Optimizer possa emitir recompensas de fidelidade por meio do sistema externo de recompensas.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497346/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497413/?captions=por_br&learn=on&enablevpops)

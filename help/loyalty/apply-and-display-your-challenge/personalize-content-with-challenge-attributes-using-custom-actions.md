@@ -1,6 +1,6 @@
 ---
-title: Personalizar conteúdo com atributos de desafio usando ações personalizadas
-description: Saiba como recuperar dados de desafio com uma ação personalizada e usá-los para personalizar dinamicamente cartões de conteúdo e experiências baseadas em código com base no progresso e nas recompensas de desafio de cada membro.
+title: Personalize o conteúdo com atributos de desafio usando ações personalizadas
+description: Saiba como recuperar dados de desafio com uma ação personalizada e usá-los para personalizar dinamicamente cartões de conteúdo e experiências baseadas em código de acordo com o progresso e as recompensas do desafio de cada membro.
 role: User
 level: Experienced
 doc-type: Feature Video
@@ -32,15 +32,13 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: b812dd2c5228314771c572a184ae396aa400d524
-workflow-type: tm+mt
-source-wordcount: 76
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '76'
+ht-degree: 100%
 ---
 
+# Personalize o conteúdo com atributos de desafio usando ações personalizadas
 
-# Personalizar conteúdo com atributos de desafio usando ações personalizadas
+Saiba como recuperar dados de desafio com uma ação personalizada e usá-los para personalizar dinamicamente cartões de conteúdo e experiências baseadas em código de acordo com o progresso e as recompensas do desafio de cada membro.
 
-Saiba como recuperar dados de desafio com uma ação personalizada e usá-los para personalizar dinamicamente cartões de conteúdo e experiências baseadas em código com base no progresso e nas recompensas de desafio de cada membro.
-
->[!VIDEO](https://video.tv.adobe.com/v/3503388/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)

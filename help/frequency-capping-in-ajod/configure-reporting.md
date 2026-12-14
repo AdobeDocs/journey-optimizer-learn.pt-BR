@@ -1,6 +1,6 @@
 ---
-title: Configurar fontes de dados de relatórios
-description: Esta etapa envolve a configuração das fontes de dados necessárias no Adobe Experience Platform para permitir a criação de relatórios sobre impressões de oferta e interações de cliques. O conjunto de dados usado para capturar esses eventos deve ser baseado em um esquema que inclua o grupo de campos Detalhes da Web para oferecer suporte aos recursos de relatórios.
+title: Configuração de fontes de dados de relatórios
+description: Esta etapa envolve a configuração das fontes de dados necessárias na Adobe Experience Platform para habilitar relatórios sobre impressões de oferta e interações de cliques. O conjunto de dados usado para capturar esses eventos deve ser baseado em um esquema que inclua o grupo de campos Detalhes da web para oferecer suporte aos recursos de relatórios.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '94'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# Configurar fontes de dados de relatórios
+# Configuração de fontes de dados de relatórios
 
 Para iniciar a configuração de relatórios do Adobe Journey Optimizer Offer Decisioning
 
-- Fazer logon no _&#x200B;**Journey Optimizer**&#x200B;_
+- Faça logon no _**Journey Optimizer**_
 
-- Navegue até _&#x200B;**Administração ->Configurações ->Relatórios ->Gerenciar ->Adicionar conjunto de dados**&#x200B;_
-- Selecione o _&#x200B;**Conjunto de dados de esquema de tempo**&#x200B;_, que armazena a impressão da oferta e os eventos de clique gerados no tutorial anterior.
+- Navegue até _**Administração ->Configurações ->Relatórios ->Gerenciar ->Adicionar conjunto de dados**_
+- Selecione _**Weather-schema-dataset**_, que armazena os eventos de impressão e de clique da oferta gerados no tutorial anterior.

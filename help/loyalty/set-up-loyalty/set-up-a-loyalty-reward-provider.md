@@ -1,6 +1,6 @@
 ---
-title: Configurar um provedor de premiação de fidelidade
-description: Saiba como configurar um provedor de premiação.
+title: Configure um provedor de recompensas de fidelidade
+description: Saiba como configurar um provedor de recompensas.
 level: Beginner
 doc-type: Feature Video
 duration: 198
@@ -26,15 +26,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 48
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '48'
+ht-degree: 100%
 ---
 
+# Configure um provedor de recompensas de fidelidade
 
-# Configurar um provedor de premiação de fidelidade
+Saiba como configurar um provedor de recompensas, criar definições de recompensa e configurar conteúdos de recompensa para que o Adobe Journey Optimizer possa emitir recompensas de fidelidade por meio do sistema externo de recompensas.
 
-Saiba como configurar um provedor de premiação, criar definições de premiação e configurar cargas de premiação para que o Adobe Journey Optimizer possa emitir recompensas de fidelidade por meio de seu sistema de recompensas externo.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497413/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497346/?learn=on&enablevpops)

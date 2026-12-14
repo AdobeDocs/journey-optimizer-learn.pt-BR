@@ -1,6 +1,6 @@
 ---
-title: Preparar estruturas de dados de fidelidade
-description: Saiba como criar esquemas XDM e conjuntos de dados habilitados para perfil no Adobe Experience Platform para receber dados de perfil de membros de fidelidade e dados de evento de fidelidade.
+title: Prepare estruturas de dados de fidelidade
+description: Saiba como criar esquemas XDM e conjuntos de dados habilitados para perfil na Adobe Experience Platform para receber dados de perfil de membros de fidelidade e dados de eventos de fidelidade.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Preparar estruturas de dados de fidelidade
+# Prepare estruturas de dados de fidelidade
 
-Saiba como configurar os esquemas XDM e os conjuntos de dados habilitados para perfis necessários para receber dados de membros de fidelidade e eventos no Adobe Experience Platform.
+Saiba como configurar os esquemas XDM e os conjuntos de dados habilitados para perfil necessários para receber dados de membros de fidelidade e dados do evento na Adobe Experience Platform.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504142/?captions=por_br&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)

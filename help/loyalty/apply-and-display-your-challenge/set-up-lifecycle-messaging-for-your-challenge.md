@@ -1,5 +1,5 @@
 ---
-title: Configurar mensagens de ciclo de vida para seu desafio
+title: Configure as mensagens de ciclo de vida para o desafio
 description: Saiba como configurar mensagens multicanal para cada estágio de um desafio de fidelidade.
 role: User
 level: Beginner
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 52
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '52'
+ht-degree: 100%
 ---
 
+# Configure as mensagens de ciclo de vida para o desafio
 
-# Configurar mensagens de ciclo de vida para seu desafio
+Saiba como configurar mensagens multicanal para cada estágio de um desafio de fidelidade, desde convites e mensagens de engajamento até notificações de conclusão e recompensa.
 
-Saiba como configurar mensagens multicanal para cada estágio de um desafio de fidelidade, de convites e mensagens de engajamento a notificações de conclusão e recompensa.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497459/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)

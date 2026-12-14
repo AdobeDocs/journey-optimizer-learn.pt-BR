@@ -1,6 +1,6 @@
 ---
-title: Publicar um desafio e gerar uma jornada
-description: Saiba como publicar um desafio e gerar uma jornada automaticamente. Descubra como as comunicações de desafio são traduzidas em orquestração de jornadas, revise a estrutura de jornadas gerada e personalize-a com condições adicionais, decisões ou lógica de otimização.
+title: Publique um desafio e gere uma jornada
+description: Saiba como publicar um desafio e gerar uma jornada automaticamente. Descubra como as comunicações de desafio são traduzidas na orquestração de jornada, revise a estrutura de jornada gerada e personalize-a com condições adicionais, decisões ou lógica de otimização.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -28,15 +28,13 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 84
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '84'
+ht-degree: 100%
 ---
 
+# Publique um desafio e gere uma jornada
 
-# Publicar um desafio e gerar uma jornada
+Saiba como publicar um desafio e gerar uma jornada automaticamente. Descubra como as comunicações de desafio são traduzidas na orquestração de jornada, revise a estrutura de jornada gerada e personalize-a com condições adicionais, decisões ou lógica de otimização.
 
-Saiba como publicar um desafio e gerar uma jornada automaticamente. Descubra como as comunicações de desafio são traduzidas em orquestração de jornadas, revise a estrutura de jornadas gerada e personalize-a com condições adicionais, decisões ou lógica de otimização.
-
->[!VIDEO](https://video.tv.adobe.com/v/3498581/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3498577/?learn=on&enablevpops)

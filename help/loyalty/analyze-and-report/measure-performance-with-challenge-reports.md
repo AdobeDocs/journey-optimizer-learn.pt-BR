@@ -1,6 +1,6 @@
 ---
-title: Meça o desempenho de desafios com relatórios de desafios
-description: Use relatórios de desafios e painéis para medir a participação, as taxas de conclusão e a receita para seu programa de fidelidade.
+title: Meça o desempenho do desafio com relatórios de desafio
+description: Use relatórios e painéis de desafios para medir a participação, as taxas de conclusão e a receita do seu programa de fidelidade.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 6494b51da77e23e184d33e235fd612700b2a801d
-workflow-type: tm+mt
-source-wordcount: 44
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '44'
+ht-degree: 100%
 ---
 
+# Meça o desempenho do desafio com relatórios de desafio
 
-# Meça o desempenho de desafios com relatórios de desafios
+Use relatórios e painéis de desafios para medir a participação, as taxas de conclusão e a receita do seu programa de fidelidade.
 
-Use relatórios de desafios e painéis para medir a participação, as taxas de conclusão e a receita para seu programa de fidelidade.
-
->[!VIDEO](https://video.tv.adobe.com/v/3497563/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)

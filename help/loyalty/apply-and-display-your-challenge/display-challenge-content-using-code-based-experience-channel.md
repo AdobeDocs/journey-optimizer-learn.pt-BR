@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
-
 
 # Exibir conteúdo de desafio usando o canal de experiência baseado em código
 
 Saiba como usar experiências baseadas em código para promover desafios de fidelidade, exibir o progresso do desafio e fornecer conteúdo personalizado no aplicativo usando HTML ou JSON.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497469/?captions=por_br&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)

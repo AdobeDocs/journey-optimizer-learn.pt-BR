@@ -1,6 +1,6 @@
 ---
-title: Conectar e mapear dados de fidelidade
-description: Saiba como configurar uma conexão de origem de API HTTP e fluxos de dados no Adobe Experience Platform e, em seguida, mapear campos de perfil de fidelidade e evento para seus conjuntos de dados.
+title: Conecte e mapeie dados de fidelidade
+description: Saiba como configurar uma conexão de origem de API HTTP e fluxos de dados na Adobe Experience Platform e, em seguida, mapear campos de perfil de fidelidade e de evento para os conjuntos de dados.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# Conectar e mapear dados de fidelidade
+# Conecte e mapeie dados de fidelidade
 
-Saiba como criar uma conexão de API HTTP e fluxos de dados e, em seguida, mapear o perfil de fidelidade recebido e os campos de evento para seus conjuntos de dados.
+Saiba como criar uma conexão de API HTTP e fluxos de dados e, em seguida, mapear os campos de perfil de fidelidade e de evento recebidos para os conjuntos de dados.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504133/?captions=por_br&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504118/?learn=on)
